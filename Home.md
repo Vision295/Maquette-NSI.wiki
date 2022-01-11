@@ -1,1 +1,2 @@
 Bienvenu dans notre répositoire de la maquette de NSI.
+Ici vous pouvez retrouver notre projet coder avec unity et exporté au format .exe. Pour le visionner il suffit de télécharger le projet en dossier compressé zip et de suivre le chemin : Maquette-NSI-main > Maquette_Unity > v1 > Maquette_Unity.exe. Pour quitter le jeu il faut le fermer en utilisant le raccourci : alt + F4.
